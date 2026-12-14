@@ -31,3 +31,8 @@ jobs:
         with:
           name: pytest-html-report
           path: report.html
+
+      - name: pytest-test-artifacts
+        path: |
+          report.html
+          test-results/
