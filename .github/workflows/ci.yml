@@ -25,14 +25,11 @@ jobs:
       - name: Run API and UI tests
         run: pytest
 
-      - name: Upload HTML Test Report
+      - name: Upload Test Artifacts
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: pytest-html-report
-          path: report.html
-
-      - name: pytest-test-artifacts
-        path: |
-          report.html
-          test-results/
+          name: pytest-test-artifacts
+          path: |
+            report.html
+            test-results/
